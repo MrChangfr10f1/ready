@@ -1,0 +1,176 @@
+body { 
+background-color :#121010;
+font-family: 'Times New Roman', serif; 
+font-size: 16px;
+margin:0 10px;
+color: white;
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+cursor: url("https://cdn.cursors-4u.net/previews/red-hunting-target-c0fe08c0-48.webp") 48 48, auto;
+}
+
+h2{text-align:center;
+background-image: url("ready or not background.png");
+margin:0px;
+Padding:20px;
+border-right:2px solid white;
+border-left:2px solid white;
+font-size: 40px;
+}
+
+
+.title-line {
+position: relative;
+display: inline-block;
+isolation: isolate;
+}
+
+.title-line::before {
+content: "";
+position: absolute;
+top: 50%;
+left: 0;
+right: 0;
+height: 2px;
+background-color: #dd1f1f;
+z-index: 0;
+}
+
+.linebehind {
+position: relative;
+z-index: 1;
+}
+
+.online {
+display: inline-block;
+transform: translateY(-16px);
+font-size:30px;
+font-family: 'Roboto', sans-serif; font-weight: 100;
+}
+
+.linedfront {
+position: relative;
+display: inline-block;
+z-index: -1;
+}
+
+.shadow{text-shadow: 0px -7px 4px white;
+}
+
+p{margin:10px 20px;}
+
+.p-align{
+max-width:75% ;
+margin:10px auto;
+font-size:20px;
+text-align:center;
+}
+
+
+h1{margin:30px 20px;
+color:White;
+font-size: 40px;
+transition: color 0.3s ease-in-out;
+}
+
+h1:hover{color:#dd1f1f;
+}
+
+.align{display:flex;
+align-items:flex-start;
+gap:20px;}
+
+
+.pros-cons-column{
+flex:1;
+min-width:0;
+}
+
+.pros-cons-list{
+font-size:20px;
+margin-top:0;
+padding-left:40px;
+}
+
+.navbar a.active{color: #dd1f1f;
+font-weight: bold;
+font-size: 20px;
+}
+
+
+.navbar ul {
+list-style-type: none;
+background-color: black; 
+overflow: hidden;
+display: flex; 
+padding:0;
+margin:0;
+border-top:2px solid white;
+border-left:2px solid white;
+border-right:2px solid white;
+}
+
+.navbar a:hover{
+background-image: radial-gradient(black,black, #dd1f1f);
+}
+
+.navbar a {color: white;
+text-decoration: none;
+padding-top: 40px;    
+padding-bottom: 40px; 
+padding-left: 10px;   
+padding-right: 10px;  
+display: block;
+border: 2px solid black;
+text-align: center; 
+cursor: inherit;
+}
+
+.navbar li{flex:1}
+
+.black{background-color:#0A0A0A;
+box-sizing:border-box;
+width:100%;
+border:2px solid white;
+flex:1;
+margin-bottom:0px;
+}
+
+footer{background-color:black;
+box-sizing:border-box;
+width:100%;
+border-right:2px solid white;
+border-left:2px solid white;
+padding-left:20px;
+padding-top:10px;
+margin-top:auto;
+margin-bottom:0;
+}
+
+footer a{color:white;
+display:inline-block;
+text-decoration:none;
+padding:20px;
+}
+
+.coloremerge h1{
+animation-name: coloremerge;
+animation-duration: 4s;
+}
+
+@keyframes coloremerge {
+from {color: #dd1f1f;}
+to {color: white;}
+}
+
+table{ width:80%;
+margin-left:20px;
+border: 2px #dd1f1f solid;
+padding:20px;
+font-size: 20px;
+margin-bottom: 30px;}
+
+td{padding-left:20px;
+padding-top:10px;
+}
